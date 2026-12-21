@@ -1,0 +1,52 @@
+How many hours do you spend daily on social media?_processed= 
+
+SWITCH([How many hours do you spend daily on social media?],
+    "4+", "alarming",
+    "2-3", "average",
+    "1", "low",
+    "less than 1","very good",
+    "Other"
+)
+------------------------------------------------------------------
+On average, how many times do you check your phone for social media notifications per day?_processed = 
+
+SWITCH([On average, how many times do you check your phone for social media notifications per day? ],
+    "10+", "alarming",
+    "6-9", "average",
+    "3-5", "low",
+    "less than 3","very good",
+    "Other"
+)
+-------------------------------------------------------------------
+On a scale of 1 to 10, how difficult is it for you to stay away from social media for a day? 1 - Very Easy 10 - Extremely Difficult _processed  = 
+
+SWITCH([On a scale of 1 to 10, how difficult is it for you to stay away from social media for a day?  (1 = Very Easy, 10 = Extremely Difficult) ],
+    "10+", "alarming",
+    "6-9", "average",
+    "3-5", "low",
+    "0-2","very good",
+    "Other"
+)
+
+-------------------------------------------------------------------
+How many minutes after waking up do you first check social media?_processed  = 
+
+SWITCH([How many minutes after waking up do you first check social media? ],
+    "30+", "Very good",
+    "15-29", "good",
+    "5-14", "average",
+    "less than 5","very bad",
+    "Other"
+)
+-------------------------------------------------------------------
+How many minutes before sleeping do you spend on social media?_processed  = 
+
+SWITCH([How many minutes before sleeping do you spend on social media?],
+    "30+", "Very good",
+    "15-29", "good",
+    "5-14", "average",
+    "less than 5","very bad",
+    "Other"
+)
+
+
